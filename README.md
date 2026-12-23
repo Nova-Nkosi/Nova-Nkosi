@@ -1,4 +1,4 @@
-# S'lindelokuhle Nkosi
+# Nhlakanipho Nkosi
 ### Aspiring Financial Engineer | Accounting & Technology
 
 I am an accounting student with a background in project coordination and technical accounting, working towards a career in financial engineering.
